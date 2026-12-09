@@ -53,10 +53,10 @@ function App() {
           </div>
         </div>
 
-       <div className="hero-image">
+      <div className="hero-image">
   <img
-    src="/Rohit%20Singh%E2%80%99s%20Neon%20Developer%20Portfolio.png"
-    alt="Rohit Singh working on a laptop"
+    src="/new%20Rohit.png"
+    alt="Rohit Singh"
     className="profile-photo"
   />
 </div>
