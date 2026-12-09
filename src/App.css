@@ -346,4 +346,12 @@ footer {
     font-size: 13px;
   }
 
+  .profile-photo {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
 }
