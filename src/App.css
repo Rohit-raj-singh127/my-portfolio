@@ -131,14 +131,12 @@ body{
 }
 
 .profile-photo{
-  width:550px;
-  height:550px;
-  object-fit:cover;
-  border-radius:25px;
-  box-shadow:0 0 40px rgba(56,189,248,.30);
-  transition:.3s;
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(56,189,248,.25);
 }
-
 .profile-photo:hover{
   transform:scale(1.03);
 }
