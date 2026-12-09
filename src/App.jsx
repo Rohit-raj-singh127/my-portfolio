@@ -55,7 +55,7 @@ function App() {
 
       <div className="hero-image">
   <img
-    src="/new%20Rohit.png"
+    src="/Rohit.png"
     alt="Rohit Singh"
     className="profile-photo"
   />
