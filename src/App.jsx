@@ -53,11 +53,13 @@ function App() {
           </div>
         </div>
 
-        <div className="hero-image">
-          <div className="profile-circle">
-            <span>👨‍💻</span>
-          </div>
-        </div>
+       <div className="hero-image">
+  <img
+    src="/Rohit%20Singh%E2%80%99s%20Neon%20Developer%20Portfolio.png"
+    alt="Rohit Singh working on a laptop"
+    className="profile-photo"
+  />
+</div>
       </section>
 
       {/* ABOUT SECTION */}
