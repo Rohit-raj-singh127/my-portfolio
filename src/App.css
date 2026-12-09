@@ -362,7 +362,7 @@ footer {
 
 .hero-image .profile-photo {
   display: block;
-  width: 220px;
+  width: 300px;
   max-width: 100%;
   height: auto;
   object-fit: contain;
@@ -371,13 +371,12 @@ footer {
 
 @media (max-width: 768px) {
   .hero-image .profile-photo {
-    width: 180px;
+    width: 250px;
   }
 }
 
 @media (max-width: 480px) {
   .hero-image .profile-photo {
-    width: 150px;
+    width: 200px;
   }
 }
-
