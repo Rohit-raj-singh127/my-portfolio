@@ -346,20 +346,42 @@ footer {
     font-size: 13px;
   }
 
-.profile-photo {
+}
+
+
+
+
+/* PROFILE PHOTO SIZE */
+
+.hero-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image .profile-photo {
   display: block;
-  width: 120px;
-  max-width: 50%;
-  height: auto;
+  width: 100px !important;
+  max-width: 100px !important;
+  height: auto !important;
   object-fit: contain;
   margin: 0 auto;
 }
 
-/* Mobile */
-@media (max-width: 480px) {
-  .profile-photo {
-    width: 90px;
-    max-width: 45%;
+@media (max-width: 768px) {
+  .hero-image .profile-photo {
+    width: 80px !important;
+    max-width: 80px !important;
   }
 }
+
+@media (max-width: 480px) {
+  .hero-image .profile-photo {
+    width: 65px !important;
+    max-width: 65px !important;
+  }
 }
+
+
+
