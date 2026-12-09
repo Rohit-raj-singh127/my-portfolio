@@ -348,29 +348,18 @@ footer {
 
 .profile-photo {
   display: block;
-  width: 100%;
-  max-width: 380px;
+  width: 220px;
+  max-width: 75%;
   height: auto;
-  max-height: 450px;
   object-fit: contain;
   margin: 0 auto;
-}
-
-/* Tablet */
-@media (max-width: 768px) {
-  .profile-photo {
-    max-width: 300px;
-    max-height: 350px;
-  }
 }
 
 /* Mobile */
 @media (max-width: 480px) {
   .profile-photo {
-    width: 85%;
-    max-width: 260px;
-    max-height: 300px;
+    width: 160px;
+    max-width: 65%;
   }
 }
-
 }
